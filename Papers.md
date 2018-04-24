@@ -1,5 +1,5 @@
-# Paper Reading Group
-This group originally started as part of the experiment assessment and research activities conducted at BPX. It has since been expanded into a weekly, lunchtime activity available to all across Blueprint Technologies.
+# NBT White Paper Reading Group
+This group originally started as part of the experiment assessment and research activities conducted at BPX. It has since been expanded into a weekly, lunchtime activity available to all of Team Blueprint.
 
 Below you will find the reading material for the weekly white paper reading group.
 
