@@ -7,10 +7,10 @@ Below you will find the reading material for the weekly white paper reading grou
 
 ***
 ## Week of April 23, 2018
-### Commercialize Quantum Technologies in Five Years
+### Quantum Computation at your fingertips 
 **Keywords**: Quantum computing
 
-[https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/45919.pdf](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/45919.pdf)
+[https://www.qilimanjaro.io/static/whitepaper.pdf](https://www.qilimanjaro.io/static/whitepaper.pdf)
 
 ***
 ## Week of April 16, 2018
