@@ -1,6 +1,8 @@
 # NBT White Paper Reading Group
 This group originally started as part of the experiment assessment and research activities conducted at BPX. It has since been expanded into a weekly, lunchtime activity available to all of Team Blueprint.
 
+The intent of the group is to create a group learning environment, where we read and discuss a whitepaper. The first half of the meeting is quiet time: enjoy your food and read through the whitepaper. The second half of the meeting is spent in discussion.
+
 Below you will find the reading material for the weekly white paper reading group.
 
 ***
