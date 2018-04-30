@@ -4,6 +4,14 @@ This group originally started as part of the experiment assessment and research 
 The intent of the group is to create a group learning environment, where we read and discuss a whitepaper. The first half of the meeting is quiet time: enjoy your food and read through the whitepaper. The second half of the meeting is spent in discussion.
 
 Below you will find the reading material for the weekly white paper reading group.
+***
+## Week of April 30, 2018
+### Automated Drones: A Giant Step in the Mining Value Chain 
+**Keywords**: Drones
+
+[http://go.airobotics.co.il/hubfs/Drones_in_Mines_WP/Automated_Drones_-_Giant_Step_in_Mining_Value_Chain.pdf](http://go.airobotics.co.il/hubfs/Drones_in_Mines_WP/Automated_Drones_-_Giant_Step_in_Mining_Value_Chain.pdf)
+
+
 
 ***
 ## Week of April 23, 2018
