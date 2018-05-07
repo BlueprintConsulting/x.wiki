@@ -4,6 +4,17 @@ This group originally started as part of the experiment assessment and research 
 The intent of the group is to create a group learning environment, where we read and discuss a whitepaper. The first half of the meeting is quiet time: enjoy your food and read through the whitepaper. The second half of the meeting is spent in discussion.
 
 Below you will find the reading material for the weekly white paper reading group.
+
+***
+## Week of May 7, 2018
+### Quantum attacks on Bitcoin, and how to protect against them 
+**Keywords**: Quantum computing, cryptocurrency
+
+[https://arxiv.org/pdf/1710.10377v1.pdf](https://arxiv.org/pdf/1710.10377v1.pdf)
+
+
+
+
 ***
 ## Week of April 30, 2018
 ### Automated Drones: A Giant Step in the Mining Value Chain 
