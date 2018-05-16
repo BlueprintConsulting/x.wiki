@@ -6,13 +6,20 @@ The intent of the group is to create a group learning environment, where we read
 Below you will find the reading material for the weekly white paper reading group.
 
 ***
+## Week of May 14, 2018
+### Transforming the Future of Retail with Robotics As-A-Service 
+**Keywords**: Robotics
+
+[https://www.tcs.com/content/dam/tcs/pdf/Industries/Retail-logistics/Abstract/Transforming-the-Future-of-Retail-with-Robotics-As-A-Service.pdf](https://www.tcs.com/content/dam/tcs/pdf/Industries/Retail-logistics/Abstract/Transforming-the-Future-of-Retail-with-Robotics-As-A-Service.pdf)
+
+
+
+***
 ## Week of May 7, 2018
 ### Quantum attacks on Bitcoin, and how to protect against them 
 **Keywords**: Quantum computing, cryptocurrency
 
 [https://arxiv.org/pdf/1710.10377v1.pdf](https://arxiv.org/pdf/1710.10377v1.pdf)
-
-
 
 
 ***
