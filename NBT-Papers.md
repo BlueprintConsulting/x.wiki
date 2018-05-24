@@ -6,6 +6,14 @@ The intent of the group is to create a group learning environment, where we read
 Below you will find the reading material for the weekly white paper reading group.
 
 ***
+## Week of May 28, 2018
+### Building Evidence for 3D Printing Applications in Medicine 
+**Keywords**: 3D Printing
+
+[https://www.researchgate.net/profile/Robert_Morrison9/publication/319288316_Building_Evidence_for_3D_Printing_Applications_in_Medicine/links/59a05171a6fdcc1a31482ad1/Building-Evidence-for-3D-Printing-Applications-in-Medicine.pdf](https://www.researchgate.net/profile/Robert_Morrison9/publication/319288316_Building_Evidence_for_3D_Printing_Applications_in_Medicine/links/59a05171a6fdcc1a31482ad1/Building-Evidence-for-3D-Printing-Applications-in-Medicine.pdf)
+
+
+***
 ## Week of May 14, 2018
 ### Transforming the Future of Retail with Robotics As-A-Service 
 **Keywords**: Robotics
