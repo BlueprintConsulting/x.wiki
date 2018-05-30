@@ -60,3 +60,9 @@ Below you will find the reading material for the weekly white paper reading grou
 
 [https://arxiv.org/pdf/1707.07410.pdf](https://arxiv.org/pdf/1707.07410.pdf)
 ***
+## Week of April 2, 2018
+### Measuring the User Experience on a Large Scale: User-Centered Metrics for Web Applications
+**Keywords**: UX
+
+[https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/36299.pdf](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/36299.pdf)
+***
